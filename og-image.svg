@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">DigiBuilder — Build a brand. Grow with purpose.</title>
+  <desc id="desc">DigiBuilder digital marketing, branding, AI and performance growth agency.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#03141f"/>
+      <stop offset=".55" stop-color="#062b43"/>
+      <stop offset="1" stop-color="#041a29"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#1594b8" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#1594b8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7cd8e3"/>
+      <stop offset="1" stop-color="#1594b8"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2aa28"/>
+      <stop offset="1" stop-color="#e76620"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#7cd8e3" stroke-opacity=".10" stroke-width="1"/>
+      <circle cx="2" cy="2" r="1.5" fill="#7cd8e3" fill-opacity=".28"/>
+    </pattern>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <linearGradient id="leftFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#020d14" stop-opacity=".72"/>
+      <stop offset=".78" stop-color="#020d14" stop-opacity=".04"/>
+      <stop offset="1" stop-color="#020d14" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <ellipse cx="940" cy="310" rx="390" ry="330" fill="url(#glow)"/>
+  <rect x="570" y="0" width="630" height="630" fill="url(#grid)" opacity=".78"/>
+  <rect width="790" height="630" fill="url(#leftFade)"/>
+  <g fill="none" stroke-linecap="round">
+    <circle cx="930" cy="315" r="225" stroke="#7cd8e3" stroke-opacity=".20" stroke-width="2"/>
+    <circle cx="930" cy="315" r="170" stroke="#1594b8" stroke-opacity=".36" stroke-width="3"/>
+    <circle cx="930" cy="315" r="112" stroke="#f2aa28" stroke-opacity=".22" stroke-width="2"/>
+    <path d="M670 395L790 326L884 352L980 226L1095 155" stroke="#7cd8e3" stroke-width="4"/>
+  </g>
+  <g>
+    <rect x="765" y="340" width="65" height="140" rx="14" fill="#1594b8" fill-opacity=".24" stroke="#7cd8e3" stroke-opacity=".64" stroke-width="2"/>
+    <rect x="855" y="270" width="65" height="210" rx="14" fill="#1594b8" fill-opacity=".34" stroke="#7cd8e3" stroke-opacity=".72" stroke-width="2"/>
+    <rect x="945" y="185" width="65" height="295" rx="14" fill="#f2aa28" fill-opacity=".16" stroke="#f2aa28" stroke-opacity=".76" stroke-width="2"/>
+    <path d="M777 358H818M867 288H908M957 203H998" stroke="#e4fbff" stroke-opacity=".34" stroke-width="2"/>
+  </g>
+  <g>
+    <circle cx="690" cy="390" r="8" fill="#7cd8e3"/>
+    <circle cx="790" cy="326" r="8" fill="#7cd8e3"/>
+    <circle cx="884" cy="352" r="8" fill="#7cd8e3"/>
+    <circle cx="980" cy="226" r="8" fill="#7cd8e3"/>
+    <circle cx="1095" cy="155" r="10" fill="#f2aa28"/>
+    <circle cx="1095" cy="155" r="20" fill="none" stroke="#f2aa28" stroke-opacity=".35" stroke-width="2"/>
+  </g>
+  <g fill="#7cd8e3" opacity=".5">
+    <circle cx="735" cy="105" r="2"/><circle cx="820" cy="84" r="2"/><circle cx="1050" cy="72" r="2"/>
+    <circle cx="1120" cy="295" r="2"/><circle cx="1080" cy="525" r="2"/><circle cx="720" cy="540" r="2"/>
+    <circle cx="650" cy="250" r="2"/><circle cx="900" cy="565" r="2"/><circle cx="1155" cy="440" r="2"/>
+  </g>
+  <rect x="76" y="76" width="36" height="6" rx="3" fill="#f2aa28"/>
+  <text x="76" y="128" fill="#f5f7f8" font-family="Inter,Arial,sans-serif" font-size="31" font-weight="800" letter-spacing="1">DIGIBUILDER</text>
+  <text x="78" y="178" fill="#f2aa28" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="800" letter-spacing="2.1">DIGITAL MARKETING  •  BRANDING  •  AI</text>
+  <text x="74" y="283" fill="#f5f7f8" font-family="Inter,Arial,sans-serif" font-size="62" font-weight="800" letter-spacing="-2.5">Build a brand.</text>
+  <text x="74" y="358" fill="#7cd8e3" font-family="Inter,Arial,sans-serif" font-size="62" font-weight="800" letter-spacing="-2.5">Grow with</text>
+  <text x="74" y="433" fill="#f2aa28" font-family="Inter,Arial,sans-serif" font-size="62" font-weight="800" letter-spacing="-2.5">purpose.</text>
+  <text x="78" y="510" fill="#c3d6dc" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="400">Content, performance marketing, websites</text>
+  <text x="78" y="543" fill="#c3d6dc" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="400">&amp; AI-powered growth solutions.</text>
+  <path d="M78 574H1122" stroke="#7cd8e3" stroke-opacity=".42"/>
+  <text x="78" y="605" fill="#7cd8e3" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="800" letter-spacing="1.1">STRATEGY  /  CREATIVE  /  PERFORMANCE</text>
+  <text x="930" y="605" fill="#f2aa28" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="800" letter-spacing="1.1">DIGIBUILDERAI.COM</text>
+</svg>
